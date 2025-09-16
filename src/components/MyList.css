@@ -1,0 +1,64 @@
+.my-list{
+    padding: 40px;
+    color: white;
+}
+
+.my-list h1{
+    margin-bottom: 20px;
+}
+
+.my-list-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.my-list-card{
+    text-align: center;
+}
+
+.my-list-card img{
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.my-list-card img:hover{
+    transform: scale(1.05);
+}
+
+.my-list-card h3{
+    margin: 10px 0;
+    font-size: 1rem;
+}
+
+.my-list-card button{
+    background: #e50914;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.my-list-card button:hover{
+    background: #f40;
+}
+
+.my-list-empty{
+    text-align: center;
+    margin-top: 50px;
+    color: white;
+}
+
+.my-list-empty button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #e50914;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
